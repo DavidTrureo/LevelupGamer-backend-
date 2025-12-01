@@ -1,5 +1,6 @@
 package com.backend.cartapp.models.entities;
 
+
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -21,6 +22,8 @@ public class Product {
     private Long price;
 
     private String imageUrl;
+
+    private Boolean isFeatured = false;
 
     public Long getId() {
         return id;
@@ -62,5 +65,11 @@ public class Product {
         this.imageUrl = imageUrl;
     }
     
-    
+    public Boolean getIsFeatured() {
+        return isFeatured;
+    }
+
+    public void setIsFeatured(Boolean isFeatured) {
+        this.isFeatured = isFeatured;
+    }
 }

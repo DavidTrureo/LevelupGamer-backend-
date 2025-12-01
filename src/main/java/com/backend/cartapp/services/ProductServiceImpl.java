@@ -21,6 +21,12 @@ public class ProductServiceImpl implements ProductService {
     }
 
     @Override
+    @Transactional(readOnly = true)
+    public List<Product> findFeatured() {
+        return repository.findByIsFeaturedTrue();
+    }
+
+    @Override
     @Transactional
     public Product save(Product product){
         return repository.save(product);

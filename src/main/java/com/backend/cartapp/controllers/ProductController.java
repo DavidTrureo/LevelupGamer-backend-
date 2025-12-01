@@ -22,6 +22,11 @@ public class ProductController {
         return service.findAll();
     }
 
+    @GetMapping("/featuredproducts")
+    public List<Product> getFeaturedProducts() {
+        return service.findFeatured();
+    }
+
     @PostMapping("/products")
     public ResponseEntity<?> create(@RequestBody ProductRequest request){
         try{

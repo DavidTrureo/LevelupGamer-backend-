@@ -5,6 +5,7 @@ public class ProductRequest {
     private String description;
     private Long price;
     private String imageUrl;
+    private Boolean isFeatured;
 
     public String getName(){return name;}
     public void setName(String n){this.name=n;}
@@ -17,4 +18,7 @@ public class ProductRequest {
 
     public String getImageUrl(){return imageUrl;}
     public void setImageUrl(String url){this.imageUrl=url;}
+
+    public Boolean getIsFeatured(){return isFeatured;}
+    public void setIsFeatured(Boolean f){this.isFeatured=f;}
 }
